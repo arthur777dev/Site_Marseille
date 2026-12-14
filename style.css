@@ -3,11 +3,11 @@
    Altere os códigos HEX abaixo para mudar as cores em todo o site de uma vez.
    ========================================================================== */
 :root {
-    --cor-principal: #97BC62
-    ;     /* Cabeçalho, botões, títulos e links */
+    /* Paleta: Pantone 19-1757 Barbados Cherry */
+    --cor-principal: #AA0A27;     /* Cabeçalho, botões, títulos e links */
     --cor-secundaria: #ffffff;    /* Fundo do menu e cards */
-    --cor-fundo: #fafafa;         /* Fundo das seções */
-    --cor-texto: #444444;         /* Texto principal */ 
+    --cor-fundo: #FBF3F4;         /* Fundo das seções (rosado bem claro) */
+    --cor-texto: #3B2A2D;         /* Texto principal */
     --cor-whatsapp: #25D366;      /* Botão do WhatsApp */
 }
 
